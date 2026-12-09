@@ -9,5 +9,33 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-032221-1479-StrongCStarAlgebraicSmaleMeanValueConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A$ be a commutative complex C*-algebra and let $P(x)=\\prod_{j=1}^{N}(x-a_j)$, where $a_1,\\ldots,a_N\\in A$ and $N=\\deg P\\ge 2$. For every $z\\in A$ with $P'(z)\\ne 0$, does there exist $w\\in A$ with $P'(w)=0$ such that, on writing $d=P(z)-P(w)$ and $q=(z-w)P'(z)$,\n$$d d^*\\le q q^*,$$\nor, with the sharper degree-dependent constant,\n$$d d^*\\le \\left(\\frac{N-1}{N}\\right)^2 q q^*?$$",
+          "title": "Strong C*-Algebraic Smale Mean Value Conjecture",
+          "value": "The conjecture asks for a single critical point in the algebra that controls the critical-value difference in the positive order. In an algebra of continuous functions this requires a continuous choice of critical point across the parameter space."
+        },
+        "zh": {
+          "statement": "设 $A$ 为交换复 C*-代数，且 $P(x)=\\prod_{j=1}^{N}(x-a_j)$，其中 $a_1,\\ldots,a_N\\in A$，$N=\\deg P\\ge 2$。对每个满足 $P'(z)\\ne 0$ 的 $z\\in A$，是否存在 $w\\in A$ 满足 $P'(w)=0$，使得记 $d=P(z)-P(w)$、$q=(z-w)P'(z)$ 后有\n$$d d^*\\le q q^*,$$\n或有采用较小次数相关常数的估计\n$$d d^*\\le \\left(\\frac{N-1}{N}\\right)^2 q q^*?$$",
+          "title": "强化 C*-代数 Smale 中值猜想",
+          "value": "该猜想要求在代数中选取一个临界点，使临界值差在正序下满足估计。对连续函数代数，这要求能在整个参数空间上连续地选取临界点。"
+        }
+      },
+      "source": {
+        "authors": [
+          "K. Mahesh Krishna"
+        ],
+        "locator": "arXiv:2206.08154v1, §2, p. 5, Conjecture 2.2, equations (5) and (6). Product derivative on p. 4.",
+        "path": "README.md",
+        "prior_credit": "Smale supplied the scalar antecedent in the citation chain. Krishna posed the C*-algebraic order bounds, derived the ordinary norm bounds in Proposition 2.3, and proved the strong degree-two case with equality in the sharper bound in the proof of Theorem 2.4.",
+        "revision": "c758f670ee8d23d61eb2e270076f03d4f1d5e076",
+        "sha256": "d2530fe1c018e25282e6b7839e31dc391844d9dc51a62046931559ecfa113068"
+      },
+      "state": "preparing",
+      "target_digest": "89f05e9d9353b37b08d3eba037b4906113846f6a5c273531f021986bb8287965"
+    }
+  }
 }
