@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "n=0 gives exactly two factors. The zero algebra cannot meet the noncriticality hypothesis. Unital algebras supply the nonunital structure as well.",
+      "clause": "algebra-and-factors",
+      "conclusion": "The target applies to each such polynomial and point satisfying the subsequent noncriticality hypothesis.",
+      "definitions": "The n+2 indices are the two starting factors and the n successive factors. The first component of the fold is their product. In the nonunital case this is evaluated in the algebra, with the monic polynomial realized in the unitization.",
+      "dependencies": "The product in arXiv:2206.08154v1, §2, p. 4, and the domain in Conjecture 2.2, p. 5. Lean uses the complex commutative C*-algebra class and the finite list of factors.",
+      "hypotheses": "The factors are in the algebra and can repeat. The monic split form is retained.",
+      "nonvacuity": "For example A=ℂ, two zero roots and z=1 give a nonzero derivative.",
+      "quantifiers": "Every commutative complex C*-algebra at Lean Type, every integer degree N≥2 via N=n+2, every N-tuple of factors, and every evaluation point.",
+      "scope_and_credit": "K. Mahesh Krishna formulated this C*-algebraic generalization in 2022. The scalar antecedent is attributed to Steve Smale.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each factor occurrence gives one term even when roots coincide. Every omitted-factor term has positive length.",
+      "clause": "formal-derivative",
+      "conclusion": "The second component gives the derivative tested for noncriticality and criticality.",
+      "definitions": "For the first two factors the derivative is x+y. Appending the factor t multiplies each earlier omitted-factor term by t and adds the earlier product. This induction gives the sum on p. 4.",
+      "dependencies": "Krishna’s derivative formula on p. 4 and the product rule for linear factors, whose derivative is one in the unitization.",
+      "hypotheses": "The derivative is algebraic and defined on arbitrary factors of the prescribed length.",
+      "nonvacuity": "For the product x² the derivative at x=1 in ℂ is 2.",
+      "quantifiers": "The same product and derivative function is evaluated at both z and each candidate w.",
+      "scope_and_credit": "The 2026 journal version on p. 43 also explicitly uses the algebraic derivative.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "P′(w) = 0 and P′(z) ≠ 0 imply w ≠ z. There is no invertibility premise in Conjecture 2.2.",
+      "clause": "critical-witness",
+      "conclusion": "The same w must have r.2 = 0 and satisfy the order bound in the conjunction.",
+      "definitions": "The derivatives are the second components p.2 and r.2.",
+      "dependencies": "Conjecture 2.2 and the derivative convention in §2.",
+      "hypotheses": "The only premise on z is P′(z) ≠ 0.",
+      "nonvacuity": "For P(x)=x² over ℂ at z=1, w=0 is such a critical point. Existence in general is a substantive part of the conjecture.",
+      "quantifiers": "For each z with nonzero derivative, an existential witness w is chosen in the same algebra.",
+      "scope_and_credit": "The domain of w is part of Krishna’s original C*-algebraic question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The scalar denominator N is at least 2. Equality is allowed. Neither formula contains division by an algebra element.",
+      "clause": "positive-order-bounds",
+      "conclusion": "The disjunction records the printed “or”. At c=1 this is (5). At c=(n+1)/(n+2) it is (6) with N=n+2. The second inequality implies the first by positivity of qq*.",
+      "definitions": "With q=(z−w)P′(z), anti-multiplicativity of star gives qq*=(z−w)P′(z)P′(z)*(z−w)*. orderBound compares dd* to c² times qq* in the spectral C*-order.",
+      "dependencies": "Conjecture 2.2, equations (5) and (6), star multiplication, Mathlib spectral order and real scalar multiplication via ℂ.",
+      "hypotheses": "The bounds apply at the same w already required to be critical. Positivity is defined by self-adjointness and nonnegative spectrum of the difference.",
+      "nonvacuity": "Degree two attains equality in the stronger bound by the midpoint identity in arXiv Theorem 2.4.",
+      "quantifiers": "Both alternatives are stated for the existentially chosen critical point w.",
+      "scope_and_credit": "Krishna’s Proposition 2.3 derives the associated norm bounds. Theorem 2.4 handles degree two. The ordinary norm conjecture, higher-order conjecture and dual lower bounds have distinct targets.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "48818eb10d77a4deb020582cfbe86c54a9626f7899553de41171a7d085746849",
+  "repository": "lean4human/L4H-20261209-032221-1479-StrongCStarAlgebraicSmaleMeanValueConjecture",
+  "reviewer_operation": "site-review-xurCL6v93h21kZaT0KkimAoHlk6jOrihAd0oefimiNE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed arXiv PDF gives the split product, omitted-factor derivative, noncritical input, critical witness in A and both positive-order inequalities. Each is present in the frozen manuscript and Target.lean. The bilingual publication agrees with the fixed English manuscript. The journal version retains equations (5) and (6) in Conjecture 2.2, while its Theorem 2.1 covers degree two. The classical scalar antecedent and the neighboring conjectures have their own scopes.",
+  "source_digest": "d2530fe1c018e25282e6b7839e31dc391844d9dc51a62046931559ecfa113068",
+  "target_id": "proposition"
+}

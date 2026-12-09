@@ -24,6 +24,30 @@
           "value": "该猜想要求在代数中选取一个临界点，使临界值差在正序下满足估计。对连续函数代数，这要求能在整个参数空间上连续地选取临界点。"
         }
       },
+      "review": {
+        "boundary_cases": "N=2 is included and the original paper proves equality in (6). Repeated factors and nonunital algebras are covered. Criticality and noncriticality force w≠z.",
+        "correspondence": {
+          "conclusion": "There is a critical point w in the algebra where dd* ≤ qq* or dd* ≤ ((N−1)/N)² qq*, with d=P(z)−P(w) and q=(z−w)P′(z).",
+          "correspondence": "Set N=n+2. Read the finite tuple as the list of factors, and identify the two fold components by induction on the factors after the first two. Expand star of a product to recover the printed right-hand sides. The positive order and scalar constants then agree term by term.",
+          "definitions": "The factor fold computes the value and omitted-factor derivative by the product rule. The C*-order compares self-adjoint differences with nonnegative spectrum. A real scalar acts via the complex scalar structure.",
+          "hypotheses": "A commutative complex C*-algebra, N≥2 split linear factors with roots in the algebra, and a point z with P′(z) ≠ 0.",
+          "reviewer": "site-review-xurCL6v93h21kZaT0KkimAoHlk6jOrihAd0oefimiNE",
+          "scope": "Conjecture 2.2 in its printed form. Proposition 2.3 relates it to the separate norm conjecture. Theorem 2.4 proves the original order bounds in degree two.",
+          "source_statement": "K. Mahesh Krishna, arXiv:2206.08154v1, §2, p. 5, Conjecture 2.2, equations (5) and (6). The algebraic derivative is defined on p. 4. The journal version preserves both formulas in Conjecture 2.2 on printed p. 43."
+        },
+        "dependencies": "The arXiv definitions on p. 4 and Conjecture 2.2 on p. 5, with Proposition 2.3 and Theorem 2.4 recording the relation to 2.1 and the degree-two case. Lean uses Mathlib’s C*-algebra structures, spectral order and finite lists.",
+        "domains": "Commutative complex C*-algebras in Lean Type, integer degrees N≥2, and all indexed roots and evaluation points in the algebra.",
+        "evidence": {
+          "audit_sha256": "108b433d5a46a89aeae910d34cfe526e6df681f7424ec511da84d8f1e90f498b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "48818eb10d77a4deb020582cfbe86c54a9626f7899553de41171a7d085746849"
+        },
+        "nonvacuity": "Already over ℂ, the split polynomial x² and z=1 satisfy the assumptions and attain equality in (6) at w=0.",
+        "preparer": "site-publication-c758f670ee8d23d61eb2e270076f03d4f1d5e076",
+        "reviewer": "site-review-xurCL6v93h21kZaT0KkimAoHlk6jOrihAd0oefimiNE",
+        "source_sha256": "d2530fe1c018e25282e6b7839e31dc391844d9dc51a62046931559ecfa113068",
+        "target_digest": "89f05e9d9353b37b08d3eba037b4906113846f6a5c273531f021986bb8287965"
+      },
       "source": {
         "authors": [
           "K. Mahesh Krishna"
@@ -34,7 +58,7 @@
         "revision": "c758f670ee8d23d61eb2e270076f03d4f1d5e076",
         "sha256": "d2530fe1c018e25282e6b7839e31dc391844d9dc51a62046931559ecfa113068"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "89f05e9d9353b37b08d3eba037b4906113846f6a5c273531f021986bb8287965"
     }
   }
